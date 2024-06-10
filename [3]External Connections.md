@@ -1,38 +1,97 @@
-## External Connections
+# External Connections
 
-### DC-INPUT
-- 12VDC -24VDC +/- 10%
-- Recommended Wire: 18-24AWG Solid or 18-22AWG Stranded
+## DC-INPUT (CN1)
+- Voltage 12VDC -24VDC +/- 10%
+- Power: at least 36W (3A) is recommanded
+- Wire: 18-24AWG Solid or 18-22AWG Stranded
 - Install Protective Earth Wire
+- Main PCB board shall connect to the chassis Earth as well
 
+| PIN | Signal Name |
+|----------|----------|
+| 1 | VDC Input |
+| 2 | GND |
+| 3 | Earth |
 ---
 
-### HAT EXPANSION SLOT
-- Support for standard Raspberry Pi HAT boards.
-- Standard device-tree overlays can be used.
-- Enclosure expansion rings can be stacked to increase the enclosure height.
-- HATs have access to full 40-pin HAT I/O and alternate functions.
-- **NOTE** : I2C1 Bus (GPIO2/GPIO3) is shared with onboard devices. I2C addresses: 0x33, 0x43, 0x44, 0x51 are reserved for onboard devices.
+## RTC BATTERY HOLDER (BT1)
+- Used CR1220 battery to retain the RTC time memory
+---
+
+## DUAL ETHERNET PORTS (CN3 & CN7)
+- 10/100 Base-T (CN7)
+- 10/100/1000 Base-T (CN3)
+- Link / Activity LEDs
+---
+
+## DUAL USB-A PORTS (CN6)
+- USB 2.0 High-Speed
+- Output 5V @ 1A and shared among all USB ports
+---
+
+## MICRO USB-B PORTS (CN5)
+- Firmware upgrade
+- Force RPIBOOT when shorted P8, 1-2 pins
+---
+
+## DISPLAY CONNECTORS (CN2, FP1, FC2)
+- Output HDMI 1920 x 1080 full HD (CN2)
+- FFC (FP1) for HDMI to LCD for touch panel application
+- Support 4 planes for DSI1 display (FC2)
+---
+
+## CAMERA CONNECTOR (FC1)
+- Support 4 planes for CAM1
+---
+
+## FAN CONNECTOR (J1)
+- Support **5V ONLY** PWM Fan controller
+  
+| PIN | Signal Name |
+|----------|----------|
+| 1 | GND |
+| 2 | +5V |
+| 3 | TACH |
+| 4 | PWM |
+---
+
+
+## RS-485 PORTS (CN11 & CN12)
+- Enable RS485 termination (apply jumper to P3 or P4 for 120ohm termination)
+- Half Duplex upto 10Mbps (depends on part selection)
+  
+| PIN | Signal Name |
+|----------|----------|
+| 1 | RS485 D+ |
+| 2 | RS485 D- |
+| 3 | Earth |
+---
+
+## PCIE PORTS (CN9 & CN10)
+- PCIe Gen 2 x1 for M.2 connector (CN10). It also support USB or SPI0 for LORA module.
+- Support USB Mini PCIe (CN9) for 3G/4G module telemetry.
+
+## SIM CONNECTOR (CN8)
+- Micro-SIM connector and interfaced to USB Mini PCIe
+- **NOTE:** Support eSIM for M.2 connector (upon request)
+---
+
+## DIGITAL I/O (CN13)
+
+### Digital Outputs:
+- Outputs are open drain
+- High Level: up to 60V can be applied to Digital Output
+- Low Level: 1.5V max @ 500mA
+### Digital Inputs:
+- Inputs have internal pull-down of 6.8kOhm.
+- High Level: minimum of 5V @ 1mA at the input terminal, 60V @ 10mA max
+- Low Level: maximum of 1V at the input terminal
 
 | PIN A | Signal Name A | Signal Name B | PIN B |
 |----------|----------|----------|----------|
-|1  |3.3Vout    |5Vout          |2
-|3  |I2C1_SDA (GPIO2) |5Vout    |4
-|5  |I2C1_SCL (GPIO3) |GND      |6
-|7  |GPIO4            |GPIO14   |8
-|9  |GND              |GPIO15   |10
-|11 |GPIO17           |GPIO18   |12
-|13 |GPIO27           |GND      |14
-|15 |GPIO22           |GPIO23   |16
-|17 |3.3Vout          |GPIO24   |18
-|19 |GPIO10           |GND      |20
-|21 |GPIO9            |GPIO25   |22
-|23 |GPIO11           |GPIO8    |24
-|25 |GND              |GPIO7    |26
-|27 |ID_SD (GPIO0)    |ID_SC (GPIO1) |28
-|29 |GPIO5            |GND      |30
-|31 |GPIO6            |GPIO12   |32
-|33 |GPIO13           | GND     |34
-|35 |GPIO19           | GPIO16  |36
-|37 |GPIO26           |GPIO20   |38
-|39 |GND              |GPIO21   |40
+|1  |DIN 1  |DOUT 1 |2
+|3  |DIN 2  |DOUT 3 |4
+|5  |GND    |GND    |6
+|7  |DIN 3  |DOUT 3 |8
+|9  |DIN 4  |DOUT 4 |10
+|11 |GND    |GND    |12
