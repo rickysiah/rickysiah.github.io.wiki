@@ -1,6 +1,6 @@
 # Headers Expansion
 
-## HAT EXPANSION SLOT (MD8)
+## HAT EXPANSION HEADER (MD8)
 - Support for standard Raspberry Pi HAT boards.
 - Standard device-tree overlays can be used.
 - HATs have access to full 40-pin HAT I/O and alternate functions.
@@ -28,3 +28,44 @@
 |35 |GPIO19           |GPIO16   |36
 |37 |GPIO26           |GPIO20   |38
 |39 |GND              |GPIO21   |40
+---
+
+## POWER EXPANSION HEADER (P1)
+- To supply on board power to an expansion board
+- VIN is between 12V to 24V from the incoming power supply
+
+| PIN A | Signal Name A | Signal Name B | PIN B |
+|----------|----------|----------|----------|
+|1  |VIN |VIN  |2
+|3  |VIN |VIN  |4
+|5  |GND |GND  |6
+|7  |GND |GND  |8
+---
+
+## USB EXPANSION HEADER (P2)
+- Support for expansion boards with dual USB and IOs
+
+| PIN A | Signal Name A | Signal Name B | PIN B |
+|----------|----------|----------|----------|
+|1  |+5V        |+5V        |2
+|3  |USBH2_D-   |USBH3_D-   |4
+|5  |USBH2_D+   |USBH3_D+   |6
+|7  |GND |GND   |8
+|9  |PCA_AIO7   |PCA_AIO5   |10
+|11 |PCA_BIO7   |PCA_AIO6   |12
+---
+
+## BOOT HEADER (P8)
+- EEPROM write enable for CM4
+- Support TV output
+- Shorting between pins 7-8 used to wake up CM4 from power down. If it is awake RUN_PG will be high so the jumper doesn't do anything. If it is asleep then RUN_PG will be at 0v and so pull global enable low
+- To perform a firmware upgrade:
+> Connect micro USB from computer to CN5, Next Force RPIBOOT when shorted P8, 1-2 pins and follow by a RESET or power cycle the board.
+
+| PIN A | Signal Name A | Signal Name B | PIN B |
+|----------|----------|----------|----------|
+|1  |GND    |nPRIBOOT   |2
+|3  |GND    |EEP_nWP    |4
+|5  |TV_OUT |NC        |6
+|7  |RUN_PG |GLOBAL_EN  |8
+---

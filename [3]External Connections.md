@@ -57,8 +57,9 @@
 
 
 ## RS-485 PORTS (CN11 & CN12)
-- Enable RS485 termination (apply jumper to P3 or P4 for 120ohm termination)
-- Half Duplex upto 10Mbps (depends on part selection)
+- Enable RS485 termination (insert jumper at P3 or P4 for 120ohm termination)
+- Half Duplex upto 10Mbps (depends on the chip selection)
+- Support isolation RS485 module (upon request, max speed is 115200bps)
   
 | PIN | Signal Name |
 |----------|----------|
