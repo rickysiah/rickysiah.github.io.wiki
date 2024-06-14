@@ -1,6 +1,6 @@
 # External Connections
 
-## DC-INPUT (CN1)
+## DC-Input (CN1)
 - Voltage 12VDC -24VDC +/- 10%
 - Power: at least 36W (3A) is recommanded
 - Wire: 18-24AWG Solid or 18-22AWG Stranded
@@ -14,37 +14,37 @@
 | 3 | Earth |
 ---
 
-## RTC BATTERY HOLDER (BT1)
+## RTC Battery Holder (BT1)
 - Used CR1220 battery to retain the RTC time memory
 ---
 
-## DUAL ETHERNET PORTS (CN3 & CN7)
+## Dual Ethernet Ports (CN3 & CN7)
 - 10/100 Base-T (CN7)
 - 10/100/1000 Base-T (CN3)
 - Link / Activity LEDs
 ---
 
-## DUAL USB-A PORTS (CN6)
+## Dual USB-A Ports (CN6)
 - USB 2.0 High-Speed
 - Output 5V @ 1A and shared among all USB ports
 ---
 
-## MICRO USB-B PORTS (CN5)
+## Micro USB-B Ports (CN5)
 - Firmware upgrade
 - Force RPIBOOT when shorted P8, 1-2 pins
 ---
 
-## DISPLAY CONNECTORS (CN2, FP1, FC2)
+## Display Connectors (CN2, FP1, FC2)
 - Output HDMI 1920 x 1080 full HD (CN2)
 - FFC (FP1) for HDMI to LCD for touch panel application
 - Support 4 planes for DSI1 display (FC2)
 ---
 
-## CAMERA CONNECTOR (FC1)
+## Camera Connector (FC1)
 - Support 4 planes for CAM1
 ---
 
-## FAN CONNECTOR (J1)
+## FAN Connector (J1)
 - Support **5V ONLY** PWM Fan controller
   
 | PIN | Signal Name |
@@ -56,7 +56,7 @@
 ---
 
 
-## RS-485 PORTS (CN11 & CN12)
+## RS-485 Ports (CN11 & CN12)
 - Enable RS485 termination (insert jumper at P3 or P4 for 120ohm termination)
 - Half Duplex upto 10Mbps (depends on the chip selection)
 - Support isolation RS485 module (upon request, max speed is 115200bps)
@@ -68,21 +68,22 @@
 | 3 | Earth |
 ---
 
-## PCIE PORTS (CN9 & CN10)
+## PCIE Ports (CN9 & CN10)
 - PCIe Gen 2 x1 for M.2 connector (CN10). It also support USB or SPI0 for LORA module.
 - Support USB Mini PCIe (CN9) for 3G/4G module telemetry.
 
-## SIM CONNECTOR (CN8)
+## SIM Connector (CN8)
 - Micro-SIM connector and interfaced to USB Mini PCIe
 - **NOTE:** Support eSIM for M.2 connector (upon request)
 ---
 
-## DIGITAL I/O (CN13)
+## Digital I/O (CN13)
 
 ### Digital Outputs:
 - Outputs are open drain
 - High Level: up to 60V can be applied to Digital Output
 - Low Level: 1.5V max @ 500mA
+
 ### Digital Inputs:
 - Inputs have internal pull-down of 6.8kOhm.
 - High Level: minimum of 5V @ 1mA at the input terminal, 60V @ 10mA max

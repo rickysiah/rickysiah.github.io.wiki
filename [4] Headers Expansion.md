@@ -1,6 +1,6 @@
 # Headers Expansion
 
-## HAT EXPANSION HEADER (MD8)
+## HAT Expansion Header (MD8)
 - Support for standard Raspberry Pi HAT boards.
 - Standard device-tree overlays can be used.
 - HATs have access to full 40-pin HAT I/O and alternate functions.
@@ -30,7 +30,7 @@
 |39 |GND              |GPIO21   |40
 ---
 
-## POWER EXPANSION HEADER (P1)
+## Power Expansion Header (P1)
 - To supply on board power to an expansion board
 - VIN is between 12V to 24V from the incoming power supply
 
@@ -42,7 +42,7 @@
 |7  |GND |GND  |8
 ---
 
-## USB EXPANSION HEADER (P2)
+## USB Expansion Header (P2)
 - Support for expansion boards with dual USB and IOs
 
 | PIN A | Signal Name A | Signal Name B | PIN B |
@@ -55,7 +55,7 @@
 |11 |PCA_BIO7   |PCA_AIO6   |12
 ---
 
-## BOOT HEADER (P8)
+## BOOT Header (P8)
 - EEPROM write enable for CM4
 - Support TV output
 - Shorting between pins 7-8 used to wake up CM4 from power down. If it is awake RUN_PG will be high so the jumper doesn't do anything. If it is asleep then RUN_PG will be at 0v and so pull global enable low
