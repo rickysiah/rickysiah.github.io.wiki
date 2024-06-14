@@ -42,6 +42,9 @@
 
 ## Camera Connector (FC1)
 - Support 4 planes for CAM1
+- The Raspberry Pi official Camera Module v1 (5-Magapixels)
+- The Raspberry Pi official Camera Module v2 (8-Magapixels)
+- The Raspberry Pi official Infrared Camera Module v2 (8-MagapixelsPi NoIR)
 ---
 
 ## FAN Connector (J1)
@@ -80,12 +83,12 @@
 ## Digital I/O (CN13)
 
 ### Digital Outputs:
-- Outputs are open drain
+- 4x digital outputs are open drain
 - High Level: up to 60V can be applied to Digital Output
 - Low Level: 1.5V max @ 500mA
 
 ### Digital Inputs:
-- Inputs have internal pull-down of 6.8kOhm.
+- 4x digital inputs have internal pull-down of 6.8kOhm.
 - High Level: minimum of 5V @ 1mA at the input terminal, 60V @ 10mA max
 - Low Level: maximum of 1V at the input terminal
 
