@@ -73,6 +73,16 @@
 ## PCIE Ports (CN9 & CN10)
 - PCIe Gen 2 x1 for M.2 connector (CN10). It also support USB or SPI0 for LORA module.
 - Support USB Mini PCIe (CN9) for 3G/4G module telemetry.
+- Example of NVMe SSDs (M.2 2242):
+  - KingSpec NE 2242, 128GB
+  - Western Digital PC SN520, 128GB
+  - Transcend MTE452T, 128GB
+
+- Example of Wireless/LTE/GPS modules (M.2 3042):
+  - Huawei ME906s-158
+  - Huawei ME936
+  - Sierra Wireless AirPrime EM7345
+  - SIMCom SIM7600G-H
 
 ## SIM Connector (CN8)
 - Micro-SIM connector and interfaced to USB Mini PCIe

@@ -18,9 +18,9 @@
 
     > NOTE: You can select other OS such as 64-bit Ubuntu by navigating into Other general purpose OS
 
-9. Click CHOOSE STORAGE and select the connected eMMC drive. Finally click WRITE and wait for a few minutes until the flashing process is complete.
+9. Click **CHOOSE STORAGE** and select the connected eMMC drive. Finally click **WRITE** and wait for a few minutes until the flashing process is complete.
 ![RPI_Final](https://github.com/rickysiah/rickysiah.github.io/blob/main/wiki_pics/RPI_Imager_Final.png)
-10. Removed the jumper from 1-2 pins at P8 so that the Boot Mode can switch back to the original position and power cycle the board
+10. Turn of the power. Next removed the USB cable and jumper from 1-2 pins at P8 so that the **RPIBOOT** can switch back to the original operation mode and finally, power up the board.
 
 ## For Linux Steps
 We will use Git to obtain the **rpiboot** source code, so make sure Git is installed
@@ -49,3 +49,17 @@ We will use Git to obtain the **rpiboot** source code, so make sure Git is insta
     ```
     sudo ./rpiboot
     ```
+6. Refer to the Windows Step from #5
+
+## For CM4 Lite version
+If your CM4 board is the Lite version **without eMMC** and you can to use a Micro SD card, we recommended you write images with an SD card reader.
+> NOTE: Please contact the technical suppport if you need such lite version for the development
+1. Download the newest **Raspberry Pi image** from [Raspberry Pi Website](https://www.raspberrypi.org/downloads/raspberry-pi-os/)
+2. Connect your Micro SD card to the host PC with the card reader
+3. Format the Micro SD card (the portable disk) by [SDFormatter](https://www.sdcard.org/downloads/formatter/)
+4. Write the Raspberry Pi image to the Sd card by [Win32DiskImager](https://win32diskimager.org/), choose the image file, and click **WRITE** to start. It may prompt you to format the CM4 again after writing, just ignore it.
+5. After writing, a disk named **BOOT** is recognized, go into the disk and modify the ***config.txt*** file. Add the line to the file:
+   ```
+   dtoverlay=dwc2,dr_mode=host
+   ```
+6. To finish, eject the **BOOT** disk from the host PC. Ensure your board remained power OFF before inserting the Micro SD card onto the board. Power up the board to continue your development
