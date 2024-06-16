@@ -58,7 +58,6 @@
 | 4 | PWM |
 ---
 
-
 ## RS-485 Ports (CN11 & CN12)
 - Enable RS485 termination (insert jumper at P3 or P4 for 120ohm termination)
 - Half Duplex upto 10Mbps (depends on the chip selection)

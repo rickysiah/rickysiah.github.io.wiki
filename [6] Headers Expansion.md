@@ -56,11 +56,10 @@
 ---
 
 ## BOOT Header (P8)
-- EEPROM write enable for CM4
+- CM4 EEPROM write enable pin
 - Support TV output
 - Shorting between pins 7-8 used to wake up CM4 from power down. If it is awake RUN_PG will be high so the jumper doesn't do anything. If it is asleep then RUN_PG will be at 0v and so pull global enable low
-- To perform a firmware upgrade:
-> Connect micro USB from computer to CN5, Next Force RPIBOOT when shorted P8, 1-2 pins and follow by a RESET or power cycle the board.
+- To perform a firmware upgrade
 
 | PIN A | Signal Name A | Signal Name B | PIN B |
 |----------|----------|----------|----------|
@@ -68,4 +67,16 @@
 |3  |GND    |EEP_nWP    |4
 |5  |TV_OUT |NC        |6
 |7  |RUN_PG |GLOBAL_EN  |8
+---
+
+## JTAG Header  (P7)
+- JTAG pin out
+  
+| PIN A | Signal Name A | Signal Name B | PIN B |
+|----------|----------|----------|----------|
+|1  |+3.3V  |TMS    |2
+|3  |GND    |TCLK   |4
+|5  |GND    |TDO    |6
+|7  |RTCK   |TDI    |8
+|9  |RTCK   |NRST   |10
 ---

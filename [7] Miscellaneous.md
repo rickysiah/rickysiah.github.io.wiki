@@ -13,20 +13,20 @@ Device Address: 10100011/0
 Support coin battery type is: CR1220.
 The driver for this peripheral is already loaded in the system image we provide.
 
-## SPI Device & Address
+## SPI Device
 1. TPM2.0 secure chip (ATTPM20P) - SPI0
 2. NOR flash (SST25VF080B) - SPI0
-3. Mini-PCIe -
+3. Mini-PCIe - SPI0
 
-## UARTs
+## USB UART & CM4 UART
 RS-485 auto-RTS timing circuit 
 2x USB-to-TTL (default)
 
-CM4 UART3_RX: GPIO5
-CM4 UART3_TX: GPIO4
+- CM4 UART3_RX: GPIO5
+- CM4 UART3_TX: GPIO4
 
-CM4 UART5_RX: GPIO13
-CM4 UART5_TX: GPIO12
+- CM4 UART5_RX: GPIO13
+- CM4 UART5_TX: GPIO12
 
 ## Micro SD
 - Used SD1 for CM4 with MMC version (default)
