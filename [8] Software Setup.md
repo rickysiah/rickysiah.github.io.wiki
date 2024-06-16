@@ -10,7 +10,7 @@
 4. Open file explorer and you will see the eMMC of the Computer Module 4 shown as a USB mass storage device
 5. Download Raspberry Pi Imager software from [this link](https://www.raspberrypi.org/software/)
 6. Open Raspberry Pi Imager software
-![RPI_Imager](C:\Project-Linux\web-project\rickysiah.github.io.wiki\pics\RPI_Imager.png)
+![RPI_Imager](https://github.com/rickysiah/rickysiah.github.io/blob/main/wiki_pics/OS-select.png)
 
 ## For Linux Steps
 We will use Git to obtain the **rpiboot** source code, so make sure Git is installed
