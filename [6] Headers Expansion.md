@@ -69,6 +69,16 @@
 |7  |RUN_PG |GLOBAL_EN  |8
 ---
 
+## TTL Debug Header  (P5)
+- A serial debug terminal pin out
+  
+| PIN | Signal Name |
+|----------|----------|
+|1  |GND
+|2  |TXD0
+|3  |RXD0
+---
+
 ## JTAG Header  (P7)
 - JTAG pin out
   
